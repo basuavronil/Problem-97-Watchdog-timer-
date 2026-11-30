@@ -6,7 +6,7 @@ It acts as a hardware **"dead man's switch."** During normal system operation, t
                   
 ---   
  
-## Key Functions
+## Key Functions   
 
 * **System Timeout Monitoring:** Continuously counts down from a designated initial value toward zero.
 * **Periodic Refresh ("Kicking/Petting"):** Resets the internal counter back to its starting count whenever the software issues an active `kick` pulse.
